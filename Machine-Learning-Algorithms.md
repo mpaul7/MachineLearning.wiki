@@ -19,3 +19,15 @@
 * Naive Bayes.
 * Classification and Regression Trees.
 * Support Vector Machines.
+
+# Machine Learning Algorithm Performance Metrics
+## Regression Metrics
+* Mean Absolute Error
+* Mean Squared Error
+* R^2
+## Classification Metrics
+* Classification Accuracy.
+* Logarithmic Loss.
+* Area Under ROC Curve.
+* Confusion Matrix.
+* Classification Report
