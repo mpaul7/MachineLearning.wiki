@@ -1,4 +1,4 @@
-Welcome to the MachineLearning wiki!
+MachineLearning wiki!
 ## What is Predictive Modelling?
 Unlike statistics, where models are used to understand data, predictive modeling is laser focused on developing models that make
 the most accurate predictions at the expense of explaining why predictions are made. Unlike the
