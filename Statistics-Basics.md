@@ -16,3 +16,10 @@ Skew refers to a distribution that is assumed Gaussian (normal or bell curve) th
 squashed in one direction or another. Many machine learning algorithms assume a Gaussian
 distribution. Knowing that an attribute has a skew may allow you to perform data preparation
 to correct the skew and later improve the accuracy of your models. 
+
+## Rescale Data
+When data is comprised of attributes with varying scales, many machine learning algorithms
+can benefit from rescaling the attributes to all have the same scale. Often this is referred to
+as **normalization** and attributes are often rescaled into the range between **0 and 1**. 
+
+This is useful for optimization algorithms used in the core of machine learning algorithms like gradient descent. It is also useful for algorithms that weight inputs like **regression** and **neural networks** and algorithms that use distance measures like **k-Nearest Neighbors**. 
